@@ -125,7 +125,6 @@ I'm particularly interested in:
   <img src="https://img.shields.io/badge/Data_Science-1F77B4?style=for-the-badge&logo=kaggle&logoColor=white" />
   <img src="https://img.shields.io/badge/Data_Analysis-2E8B57?style=for-the-badge&logo=plotly&logoColor=white" />
   <img src="https://img.shields.io/badge/Statistics-6A5ACD?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
@@ -471,14 +470,6 @@ I want to become a **strong AI & Data professional** capable of working across t
 
 > The ultimate goal isn't simply to build bigger models.  
 > It's to build **better systems around intelligence**.
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/NishantDas0079/NishantDas0079/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</div>
 
 ---
 
