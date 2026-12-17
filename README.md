@@ -34,6 +34,15 @@ I build AI systems end to end and I care whether they actually work, not just wh
 
 ---
 
+### Current Focus
+
+- Building and evaluating LLM-powered systems, with an emphasis on grounding and evidence
+- Strengthening the fundamentals behind the models — statistics, linear algebra and optimisation
+- Moving from single scripts toward pipelines: ingestion, processing, storage and analysis
+- Learning system design so the things I build stay reliable as they grow
+
+---
+
 ## Featured Projects
 
 **[Evidence-Pilot](https://github.com/NishantDas0079/Evidence-Pilot)** — Audits a coding agent's final report claim by claim against its recorded run, returning SUPPORTED, CONTRADICTED or INSUFFICIENT_EVIDENCE with a quoted source for every verdict. Scored **27/29 correct on a held-out test split**; backed by **78 automated tests**; live demo and walkthrough video included.
@@ -53,6 +62,18 @@ I build AI systems end to end and I care whether they actually work, not just wh
 
 ---
 
+## More Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**CreditCard-Fraud-Detection**](https://github.com/NishantDas0079/CreditCard-Fraud-Detection) | End-to-end XGBoost pipeline for imbalanced fraud classification, with EDA and an interactive dashboard | Python · XGBoost · Streamlit |
+| [**Customer_Churn_Prediction**](https://github.com/NishantDas0079/Customer_Churn_Prediction) | Churn classifier for a telecom dataset, with preprocessing and evaluation scripts | Python · scikit-learn |
+| [**Universal-Code-Assistant**](https://github.com/NishantDas0079/Universal-Code-Assistant) | Web app that analyses code across languages, flags bugs and security issues, and suggests fixes | FastAPI · Python |
+| [**Swytchcode-Todoist-Agent**](https://github.com/NishantDas0079/Swytchcode-Todoist-Agent) | Natural-language agent that manages Todoist tasks through conversation | OpenAI Agents SDK · Python |
+| [**InsureX**](https://github.com/NishantDas0079/InsureX) | AI-assisted digital insurance platform, built as a full-stack TypeScript application | TypeScript · Vite |
+
+---
+
 ## Tech Stack
 
 **Languages**
@@ -60,6 +81,7 @@ I build AI systems end to end and I care whether they actually work, not just wh
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 </p>
 
 **ML & Data**
@@ -78,13 +100,28 @@ I build AI systems end to end and I care whether they actually work, not just wh
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
+**AI & Automation**
+<p>
+  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" />
+</p>
+
 **Tools**
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
+
+---
+
+### Education
+
+**B.Sc. Computer Science (Hons.)** — Ramanujan College, University of Delhi
+First-year CGPA: **9.0**
+
+Coursework includes data structures and algorithms, object-oriented programming, databases, operating systems, computer architecture, discrete mathematics and statistics.
 
 ---
 
